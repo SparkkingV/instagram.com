@@ -1,5 +1,5 @@
 
-const API_URL = "http://127.0.0.1:5000";
+const API_URL = "sb_publishable_ZRGW4WVguAyFYj08Yt0UtA_uNbp6Cm8";
 
 async function loadDashboard() {
 
