@@ -1,0 +1,78 @@
+ 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PHISHLAB | Login Simulation</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="page">
+
+        <section class="login-card">
+
+            <div class="brand">
+                <h1>PHISHLAB</h1>
+                <span>SECURITY AWARENESS SIMULATION</span>
+            </div>
+
+            <h2>Welcome to the simulation</h2>
+
+            <p class="description">
+                Use your designated synthetic test account.
+            </p>
+
+            <form id="simulationForm">
+
+                <input
+                    type="text"
+                    id="username"
+                    placeholder="Test username"
+                    autocomplete="off"
+                    required
+                >
+
+                <input
+                    type="password"
+                    id="password"
+                    placeholder="Test password"
+                    required
+                >
+
+                <button type="submit" id="submitBtn">
+                    Log in
+                </button>
+
+                <p id="message"></p>
+
+            </form>
+
+            <div class="divider">
+                <span>OR</span>
+            </div>
+
+            <a href="#" class="forgot">
+                About this simulation
+            </a>
+
+        </section>
+
+        <section class="signup-card">
+            <p>
+                Educational cybersecurity project.
+                <strong>Never enter real account credentials.</strong>
+            </p>
+        </section>
+
+        <footer>
+            PHISHLAB · CYSEC PROJECT · 2026
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

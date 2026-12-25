@@ -1,0 +1,81 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>PHISHLAB | Admin Dashboard</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="dashboard">
+
+        <header class="dash-header">
+            <div>
+                <h1>PHISHLAB</h1>
+                <p>Simulation Monitoring Dashboard</p>
+            </div>
+
+            <span class="status">● SYSTEM ONLINE</span>
+            <button onclick="logout()">Logout</button>
+        </header>
+
+        <section class="stats">
+
+            <div class="stat-card">
+                <p>Total Submissions</p>
+                <h2 id="totalSubmissions">--</h2>
+            </div>
+
+            <div class="stat-card">
+                <p>Unique Test Accounts</p>
+                <h2 id="uniqueAccounts">--</h2>
+            </div>
+
+            <div class="stat-card">
+                <p>Recent Records</p>
+                <h2 id="recentRecords">--</h2>
+            </div>
+
+        </section>
+
+        <section class="records">
+
+            <div class="records-header">
+                <h2>Recent Simulation Records</h2>
+                <button onclick="loadDashboard()">Refresh</button>
+            </div>
+
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Test Username</th>
+                            <th>Password Length</th>
+                            <th>Submitted At</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="recordsBody">
+                        <tr>
+                            <td colspan="4">Loading records...</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <p id="dashboardMessage"></p>
+
+        </section>
+
+    </main>
+
+    <script src="dashboard.js"></script>
+
+</body>
+</html>

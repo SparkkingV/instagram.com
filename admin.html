@@ -1,0 +1,51 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PHISHLAB | Admin Access</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="page">
+        <section class="login-card">
+
+            <div class="brand">
+                <h1>PHISHLAB</h1>
+                <span>ADMINISTRATION</span>
+            </div>
+
+            <h2>Administrator Login</h2>
+
+            <form id="adminForm">
+                <input
+                    type="text"
+                    id="adminUsername"
+                    placeholder="Username"
+                    autocomplete="username"
+                    required
+                >
+
+                <input
+                    type="password"
+                    id="adminPassword"
+                    placeholder="Password"
+                    autocomplete="current-password"
+                    required
+                >
+
+                <button type="submit" id="adminButton">
+                    Authenticate
+                </button>
+
+                <p id="adminMessage"></p>
+            </form>
+
+        </section>
+    </main>
+
+    <script src="admin.js"></script>
+</body>
+</html>
